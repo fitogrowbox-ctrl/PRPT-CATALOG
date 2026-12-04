@@ -1,0 +1,743 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-05 02:41">
+  <shop>
+    <name>PRPT</name>
+    <company>PRPT STUDIO</company>
+    <url>https://prpt.tilda.ws/</url>
+    <currencies>
+      <currency id="RUR" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Ведение маркетплейсов</category>
+      <category id="2">Фото и дизайн</category>
+      <category id="3">Видео и контент</category>
+      <category id="4">Маркетплейсы и инфографика</category>
+      <category id="5">Разработка сайтов</category>
+      <category id="6">Рекламное продвижение</category>
+      <category id="7">Сертификация продукции</category>
+      <category id="8">ПО — Нейросети</category>
+      <category id="9">ПО — Windows и Office</category>
+      <category id="10">ПО — Дизайн и видео</category>
+      <category id="11">ПО — Проектирование и 3D</category>
+      <category id="12">ПО — Разработка и IT</category>
+      <category id="13">ПО — Безопасность</category>
+    </categories>
+    <offers>
+      <offer id="PRPT-011" available="true">
+        <name>Ведение магазина — Расширенный</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>43900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Расширенный тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
+      </offer>
+      <offer id="PRPT-010" available="true">
+        <name>Ведение магазина — Стандарт</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>24900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Тариф «Стандарт» для ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
+      </offer>
+      <offer id="PRPT-009" available="true">
+        <name>Ведение магазина — Базовый</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>14900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <description>Базовый тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
+      </offer>
+      <offer id="PRPT-008" available="true">
+        <name>AI-фото по исходнику</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>555</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <description>Создание или обработка фото с помощью нейросетей на основе исходного изображения. Цена за одну единицу.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac99653c908d207d9fc1266d3/orig</picture>
+      </offer>
+      <offer id="PRPT-007" available="true">
+        <name>FULL CONTENT</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>24990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <description>Комплексный контент: фото, видео и дизайн. Состав работ по техническому заданию.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/20222640/2a000001a1fac985f168ce174b6201444788/orig</picture>
+      </offer>
+      <offer id="PRPT-006" available="true">
+        <name>PHOTO + DESIGN</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>23990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <description>Предметная фотосъёмка, обработка изображений и дизайн. Состав работ по техническому заданию.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac97159531bf9098e5c8ce0ae/orig</picture>
+      </offer>
+      <offer id="PRPT-005" available="true">
+        <name>OPTIMUM — 7 слайдов</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>7990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <description>Пакет OPTIMUM: инфографика для маркетплейсов, 7 слайдов. Состав и материалы согласуются по техническому заданию.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/19300642/2a000001a1fac95aa596a86beded179c0a90/orig</picture>
+      </offer>
+      <offer id="PRPT-004" available="true">
+        <name>START — 5 слайдов</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>3490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <description>Пакет START: инфографика для маркетплейсов, 5 слайдов. Состав и материалы согласуются по техническому заданию.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21065090/2a000001a1fac946ff30e2cdd0264f129944/orig</picture>
+      </offer>
+      <offer id="PRPT-003" available="true">
+        <name>Съёмка видео для рекламы</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>14999</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <description>Съёмка рекламных роликов, монтаж и разработка креатива. Стоимость от 14 999 ₽, состав работ по техническому заданию.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac9f3d268a887855a022cf18a/orig</picture>
+      </offer>
+      <offer id="PRPT-002" available="true">
+        <name>Одностраничный сайт</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>20000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <description>Разработка одностраничного сайта на Tilda: лендинг и структура страницы. Стоимость от 20 000 ₽, итоговая цена зависит от технического задания.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8cbde356aafcb82f2b6994c/orig</picture>
+      </offer>
+      <offer id="PRPT-001" available="true">
+        <name>Рекламное сопровождение</name>
+        <url>https://prpt.tilda.ws/</url>
+        <price>15900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <description>Яндекс Директ, VK Ads и аналитика рекламных кампаний. Рекламный бюджет оплачивается отдельно. Состав работ определяется техническим заданием. Стоимость указана за месяц.</description>
+        <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8acb5e68953a51c831756c5/orig</picture>
+      </offer>
+      <offer id="PRPT-CERT-001" available="true">
+        <name>Декларация ТР ТС / ЕАЭС</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>9000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Декларация ТР ТС / ЕАЭС. Партнёр СертУсс. Стоимость от 9000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-002" available="true">
+        <name>Сертификат ТР ТС / ЕАЭС</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>45000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Сертификат ТР ТС / ЕАЭС. Партнёр СертУсс. Стоимость от 45000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-003" available="true">
+        <name>Свидетельство государственной регистрации (СГР)</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>65000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Свидетельство государственной регистрации (СГР). Партнёр СертУсс. Стоимость от 65000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-004" available="true">
+        <name>Отказное письмо</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>4500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Отказное письмо. Партнёр СертУсс. Стоимость от 4500 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-005" available="true">
+        <name>Заключение ФСТЭК / ЭКСКОНТ</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Заключение ФСТЭК / ЭКСКОНТ. Партнёр СертУсс. Стоимость от 35000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-006" available="true">
+        <name>Заключение ФСВТС</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>75000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Заключение ФСВТС. Партнёр СертУсс. Стоимость от 75000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-007" available="true">
+        <name>Сертификат происхождения СТ-1</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Сертификат происхождения СТ-1. Партнёр СертУсс. Стоимость от 35000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-008" available="true">
+        <name>Документы ФСБ</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>50000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Документы ФСБ. Партнёр СертУсс. Стоимость от 50000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-009" available="true">
+        <name>Заключение КЭК</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>35000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Заключение КЭК. Партнёр СертУсс. Стоимость от 35000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-010" available="true">
+        <name>Сертификат средств связи</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>75000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Сертификат средств связи. Партнёр СертУсс. Стоимость от 75000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-011" available="true">
+        <name>Декларация средств связи</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>40000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Декларация средств связи. Партнёр СертУсс. Стоимость от 40000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-012" available="true">
+        <name>Технические условия (ТУ)</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>9000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Технические условия (ТУ). Партнёр СертУсс. Стоимость от 9000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-013" available="true">
+        <name>Паспорт безопасности</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>13500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Паспорт безопасности. Партнёр СертУсс. Стоимость от 13500 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-014" available="true">
+        <name>MSDS / SDS</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>16500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: MSDS / SDS. Партнёр СертУсс. Стоимость от 16500 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-015" available="true">
+        <name>Обоснование безопасности (ОБ)</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Обоснование безопасности (ОБ). Партнёр СертУсс. Стоимость от 10000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-016" available="true">
+        <name>Добровольный сертификат</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>12000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат. Партнёр СертУсс. Стоимость от 12000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-017" available="true">
+        <name>Сертификация ISO</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>15000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Сертификация ISO. Партнёр СертУсс. Стоимость от 15000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-018" available="true">
+        <name>Пожарный сертификат</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>20000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Пожарный сертификат. Партнёр СертУсс. Стоимость от 20000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-SOFT-001" available="true">
+        <name>ChatGPT Plus</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2790</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Тексты, анализ данных, изображения и рабочие задачи.</description>
+      </offer>
+      <offer id="PRPT-SOFT-006" available="true">
+        <name>ChatGPT Pro X5</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>11990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Расширенный тариф для интенсивной работы.</description>
+      </offer>
+      <offer id="PRPT-SOFT-007" available="false">
+        <name>ChatGPT Pro X20</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>19999</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Тариф с повышенными лимитами использования. Стоимость и наличие уточняются.</description>
+      </offer>
+      <offer id="PRPT-SOFT-002" available="true">
+        <name>Claude Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Работа с документами, текстами и кодом.</description>
+      </offer>
+      <offer id="PRPT-SOFT-003" available="true">
+        <name>Perplexity Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Поиск информации и исследовательские задачи.</description>
+      </offer>
+      <offer id="PRPT-SOFT-008" available="false">
+        <name>Cursor Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2690</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Редактор кода с ИИ-инструментами.</description>
+      </offer>
+      <offer id="PRPT-SOFT-009" available="true">
+        <name>Gemini Pro + VEO 3 + Nano Banana Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Комплект инструментов для текста, изображений и видео.</description>
+      </offer>
+      <offer id="PRPT-SOFT-010" available="false">
+        <name>Antigravity IDE</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Среда разработки с ИИ.</description>
+      </offer>
+      <offer id="PRPT-SOFT-011" available="true">
+        <name>Suno AI</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>Генерация музыки и аудиоматериалов.</description>
+      </offer>
+      <offer id="PRPT-SOFT-012" available="true">
+        <name>Grok 4</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>3590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>8</categoryId>
+        <description>ИИ-ассистент для повседневных задач.</description>
+      </offer>
+      <offer id="PRPT-SOFT-004" available="true">
+        <name>Windows 11 Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Профессиональная редакция Windows.</description>
+      </offer>
+      <offer id="PRPT-SOFT-013" available="true">
+        <name>Windows 10 Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Для совместимых систем; учитывайте сроки поддержки.</description>
+      </offer>
+      <offer id="PRPT-SOFT-014" available="true">
+        <name>Office 2021 Professional Plus</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Офисный пакет для документов и таблиц.</description>
+      </offer>
+      <offer id="PRPT-SOFT-015" available="true">
+        <name>Office 2024 Professional Plus LTSC</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Офисные приложения; условия лицензии уточняются.</description>
+      </offer>
+      <offer id="PRPT-SOFT-016" available="true">
+        <name>Microsoft 365 Personal</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>3490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Офисные приложения и облачные функции.</description>
+      </offer>
+      <offer id="PRPT-SOFT-017" available="true">
+        <name>Microsoft 365 Family</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>3990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Семейный тариф Microsoft 365.</description>
+      </offer>
+      <offer id="PRPT-SOFT-018" available="true">
+        <name>Microsoft Visio</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Диаграммы, схемы и процессы.</description>
+      </offer>
+      <offer id="PRPT-SOFT-019" available="true">
+        <name>Microsoft Project</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <description>Планирование проектов.</description>
+      </offer>
+      <offer id="PRPT-SOFT-020" available="unknown">
+        <name>Adobe Creative Cloud Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>10</categoryId>
+        <description>Набор творческих приложений Adobe.</description>
+      </offer>
+      <offer id="PRPT-SOFT-005" available="true">
+        <name>Adobe Photography Plan 1TB</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>10990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>10</categoryId>
+        <description>Photoshop и Lightroom.</description>
+      </offer>
+      <offer id="PRPT-SOFT-021" available="true">
+        <name>Adobe Photoshop Elements &amp; Premiere Elements 2025</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>3490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>10</categoryId>
+        <description>Обработка фотографий и монтаж видео.</description>
+      </offer>
+      <offer id="PRPT-SOFT-022" available="true">
+        <name>Adobe Acrobat Standard</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>740</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>10</categoryId>
+        <description>Работа с PDF-документами.</description>
+      </offer>
+      <offer id="PRPT-SOFT-023" available="true">
+        <name>Adobe Substance 3D</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>10</categoryId>
+        <description>Текстурирование и 3D-материалы.</description>
+      </offer>
+      <offer id="PRPT-SOFT-024" available="true">
+        <name>AutoCAD</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1950</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <description>Чертежи и проектирование. Версия по запросу. Проверяйте право коммерческого использования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-025" available="true">
+        <name>Revit</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <description>BIM-проектирование. Проверяйте право коммерческого использования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-026" available="true">
+        <name>3ds Max</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <description>Трёхмерная графика и визуализация. Проверяйте право коммерческого использования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-027" available="true">
+        <name>Maya</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1950</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <description>3D-моделирование и анимация. Проверяйте право коммерческого использования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-028" available="true">
+        <name>Inventor</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2490</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <description>Инженерное проектирование. Проверяйте право коммерческого использования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-029" available="false">
+        <name>JetBrains All Apps</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>3990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Набор инструментов для разработки.</description>
+      </offer>
+      <offer id="PRPT-SOFT-030" available="false">
+        <name>JetBrains PyCharm</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Среда разработки Python.</description>
+      </offer>
+      <offer id="PRPT-SOFT-031" available="false">
+        <name>JetBrains IntelliJ IDEA Ultimate</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>IDE для JVM и других технологий.</description>
+      </offer>
+      <offer id="PRPT-SOFT-032" available="false">
+        <name>JetBrains PhpStorm</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Среда разработки PHP.</description>
+      </offer>
+      <offer id="PRPT-SOFT-033" available="false">
+        <name>JetBrains WebStorm</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>IDE для JavaScript и TypeScript.</description>
+      </offer>
+      <offer id="PRPT-SOFT-034" available="true">
+        <name>Parallels Desktop Pro</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>6890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Виртуализация на macOS.</description>
+      </offer>
+      <offer id="PRPT-SOFT-035" available="true">
+        <name>Parallels Desktop Standard</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>4890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Виртуализация для повседневных задач.</description>
+      </offer>
+      <offer id="PRPT-SOFT-036" available="true">
+        <name>Windows Server</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>790</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Серверные редакции, подбор лицензирования.</description>
+      </offer>
+      <offer id="PRPT-SOFT-037" available="true">
+        <name>Microsoft SQL Server</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2890</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Системы управления базами данных.</description>
+      </offer>
+      <offer id="PRPT-SOFT-038" available="true">
+        <name>Visual Studio</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>12</categoryId>
+        <description>Среда разработки Microsoft.</description>
+      </offer>
+      <offer id="PRPT-SOFT-039" available="unknown">
+        <name>Kaspersky</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>2590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>13</categoryId>
+        <description>Защита устройств и данных.</description>
+      </offer>
+      <offer id="PRPT-SOFT-040" available="true">
+        <name>ESET NOD32</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1390</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>13</categoryId>
+        <description>Защита рабочих и домашних устройств.</description>
+      </offer>
+      <offer id="PRPT-SOFT-041" available="true">
+        <name>Dr.Web</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>690</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>13</categoryId>
+        <description>Антивирусные решения.</description>
+      </offer>
+      <offer id="PRPT-SOFT-042" available="unknown">
+        <name>PRO32</name>
+        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <price>1790</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>13</categoryId>
+        <description>Решения для защиты устройств.</description>
+      </offer>
+      <offer id="PRPT-CERT-019" available="true">
+        <name>Экспертиза документов для таможни</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Экспертиза документов для таможни. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-020" available="true">
+        <name>Регистрация в ГКРЧ</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Регистрация в ГКРЧ. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-021" available="true">
+        <name>Регистрация в Роскомнадзоре</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Регистрация в Роскомнадзоре. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-022" available="true">
+        <name>Декларация ТР ТС НВО</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Декларация ТР ТС НВО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-023" available="true">
+        <name>Декларация ТР ТС ЭМС</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Декларация ТР ТС ЭМС. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-024" available="true">
+        <name>Декларация ТР ТС БМиО</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Декларация ТР ТС БМиО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-025" available="true">
+        <name>Нотификация ФСБ</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Нотификация ФСБ. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-026" available="true">
+        <name>Руководство по эксплуатации (РЭ)</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Руководство по эксплуатации (РЭ). Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-027" available="true">
+        <name>Добровольный сертификат — сейсмика</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат — сейсмика. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-028" available="true">
+        <name>Добровольный сертификат — климатическое исполнение</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат — климатическое исполнение. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-029" available="true">
+        <name>Добровольный сертификат — без ГМО</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат — без ГМО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-030" available="true">
+        <name>Добровольный сертификат — Халяль</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат — Халяль. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-031" available="true">
+        <name>Добровольный сертификат — Кошер</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат — Кошер. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-032" available="true">
+        <name>Добровольный сертификат «Чистый продукт»</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат «Чистый продукт». Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-033" available="true">
+        <name>Добровольный сертификат промышленной безопасности</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Добровольный сертификат промышленной безопасности. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-034" available="true">
+        <name>Отказное письмо от добровольного органа</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Отказное письмо от добровольного органа. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+      <offer id="PRPT-CERT-035" available="true">
+        <name>Отрицательное решение</name>
+        <url>https://prpt.tilda.ws/certification</url>
+        <price>10000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <description>Сопровождение оформления: Отрицательное решение. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
