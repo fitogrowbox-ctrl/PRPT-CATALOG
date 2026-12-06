@@ -3,7 +3,7 @@
   <shop>
     <name>PRPT</name>
     <company>PRPT STUDIO</company>
-    <url>https://prpt.tilda.ws/</url>
+    <url>https://prptstudio.ru/</url>
     <currencies>
       <currency id="RUR" rate="1" />
     </currencies>
@@ -25,7 +25,7 @@
     <offers>
       <offer id="PRPT-011" available="true">
         <name>Ведение магазина — Расширенный</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>43900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -34,7 +34,7 @@
       </offer>
       <offer id="PRPT-010" available="true">
         <name>Ведение магазина — Стандарт</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>24900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -43,7 +43,7 @@
       </offer>
       <offer id="PRPT-009" available="true">
         <name>Ведение магазина — Базовый</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>14900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
@@ -52,7 +52,7 @@
       </offer>
       <offer id="PRPT-008" available="true">
         <name>AI-фото по исходнику</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>555</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
@@ -61,7 +61,7 @@
       </offer>
       <offer id="PRPT-007" available="true">
         <name>FULL CONTENT</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>24990</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
@@ -70,7 +70,7 @@
       </offer>
       <offer id="PRPT-006" available="true">
         <name>PHOTO + DESIGN</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>23990</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
@@ -79,7 +79,7 @@
       </offer>
       <offer id="PRPT-005" available="true">
         <name>OPTIMUM — 7 слайдов</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>7990</price>
         <currencyId>RUR</currencyId>
         <categoryId>4</categoryId>
@@ -88,7 +88,7 @@
       </offer>
       <offer id="PRPT-004" available="true">
         <name>START — 5 слайдов</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>3490</price>
         <currencyId>RUR</currencyId>
         <categoryId>4</categoryId>
@@ -97,7 +97,7 @@
       </offer>
       <offer id="PRPT-003" available="true">
         <name>Съёмка видео для рекламы</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>14999</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
@@ -106,7 +106,7 @@
       </offer>
       <offer id="PRPT-002" available="true">
         <name>Одностраничный сайт</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>20000</price>
         <currencyId>RUR</currencyId>
         <categoryId>5</categoryId>
@@ -115,7 +115,7 @@
       </offer>
       <offer id="PRPT-001" available="true">
         <name>Рекламное сопровождение</name>
-        <url>https://prpt.tilda.ws/</url>
+        <url>https://prptstudio.ru/</url>
         <price>15900</price>
         <currencyId>RUR</currencyId>
         <categoryId>6</categoryId>
@@ -124,7 +124,7 @@
       </offer>
       <offer id="PRPT-CERT-001" available="true">
         <name>Декларация ТР ТС / ЕАЭС</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>9000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -132,7 +132,7 @@
       </offer>
       <offer id="PRPT-CERT-002" available="true">
         <name>Сертификат ТР ТС / ЕАЭС</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>45000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -140,7 +140,7 @@
       </offer>
       <offer id="PRPT-CERT-003" available="true">
         <name>Свидетельство государственной регистрации (СГР)</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>65000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -148,7 +148,7 @@
       </offer>
       <offer id="PRPT-CERT-004" available="true">
         <name>Отказное письмо</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>4500</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -156,7 +156,7 @@
       </offer>
       <offer id="PRPT-CERT-005" available="true">
         <name>Заключение ФСТЭК / ЭКСКОНТ</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>35000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -164,7 +164,7 @@
       </offer>
       <offer id="PRPT-CERT-006" available="true">
         <name>Заключение ФСВТС</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>75000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -172,7 +172,7 @@
       </offer>
       <offer id="PRPT-CERT-007" available="true">
         <name>Сертификат происхождения СТ-1</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>35000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -180,7 +180,7 @@
       </offer>
       <offer id="PRPT-CERT-008" available="true">
         <name>Документы ФСБ</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>50000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -188,7 +188,7 @@
       </offer>
       <offer id="PRPT-CERT-009" available="true">
         <name>Заключение КЭК</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>35000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -196,7 +196,7 @@
       </offer>
       <offer id="PRPT-CERT-010" available="true">
         <name>Сертификат средств связи</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>75000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -204,7 +204,7 @@
       </offer>
       <offer id="PRPT-CERT-011" available="true">
         <name>Декларация средств связи</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>40000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -212,7 +212,7 @@
       </offer>
       <offer id="PRPT-CERT-012" available="true">
         <name>Технические условия (ТУ)</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>9000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -220,7 +220,7 @@
       </offer>
       <offer id="PRPT-CERT-013" available="true">
         <name>Паспорт безопасности</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>13500</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -228,7 +228,7 @@
       </offer>
       <offer id="PRPT-CERT-014" available="true">
         <name>MSDS / SDS</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>16500</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -236,7 +236,7 @@
       </offer>
       <offer id="PRPT-CERT-015" available="true">
         <name>Обоснование безопасности (ОБ)</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -244,7 +244,7 @@
       </offer>
       <offer id="PRPT-CERT-016" available="true">
         <name>Добровольный сертификат</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>12000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -252,7 +252,7 @@
       </offer>
       <offer id="PRPT-CERT-017" available="true">
         <name>Сертификация ISO</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>15000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -260,7 +260,7 @@
       </offer>
       <offer id="PRPT-CERT-018" available="true">
         <name>Пожарный сертификат</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>20000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -268,7 +268,7 @@
       </offer>
       <offer id="PRPT-SOFT-001" available="true">
         <name>ChatGPT Plus</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2790</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -276,7 +276,7 @@
       </offer>
       <offer id="PRPT-SOFT-006" available="true">
         <name>ChatGPT Pro X5</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>11990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -284,7 +284,7 @@
       </offer>
       <offer id="PRPT-SOFT-007" available="false">
         <name>ChatGPT Pro X20</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>19999</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -292,7 +292,7 @@
       </offer>
       <offer id="PRPT-SOFT-002" available="true">
         <name>Claude Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -300,7 +300,7 @@
       </offer>
       <offer id="PRPT-SOFT-003" available="true">
         <name>Perplexity Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -308,7 +308,7 @@
       </offer>
       <offer id="PRPT-SOFT-008" available="false">
         <name>Cursor Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2690</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -316,7 +316,7 @@
       </offer>
       <offer id="PRPT-SOFT-009" available="true">
         <name>Gemini Pro + VEO 3 + Nano Banana Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -324,7 +324,7 @@
       </offer>
       <offer id="PRPT-SOFT-010" available="false">
         <name>Antigravity IDE</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -332,7 +332,7 @@
       </offer>
       <offer id="PRPT-SOFT-011" available="true">
         <name>Suno AI</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -340,7 +340,7 @@
       </offer>
       <offer id="PRPT-SOFT-012" available="true">
         <name>Grok 4</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>3590</price>
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
@@ -348,7 +348,7 @@
       </offer>
       <offer id="PRPT-SOFT-004" available="true">
         <name>Windows 11 Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -356,7 +356,7 @@
       </offer>
       <offer id="PRPT-SOFT-013" available="true">
         <name>Windows 10 Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1590</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -364,7 +364,7 @@
       </offer>
       <offer id="PRPT-SOFT-014" available="true">
         <name>Office 2021 Professional Plus</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -372,7 +372,7 @@
       </offer>
       <offer id="PRPT-SOFT-015" available="true">
         <name>Office 2024 Professional Plus LTSC</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2490</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -380,7 +380,7 @@
       </offer>
       <offer id="PRPT-SOFT-016" available="true">
         <name>Microsoft 365 Personal</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>3490</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -388,7 +388,7 @@
       </offer>
       <offer id="PRPT-SOFT-017" available="true">
         <name>Microsoft 365 Family</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>3990</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -396,7 +396,7 @@
       </offer>
       <offer id="PRPT-SOFT-018" available="true">
         <name>Microsoft Visio</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>890</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -404,7 +404,7 @@
       </offer>
       <offer id="PRPT-SOFT-019" available="true">
         <name>Microsoft Project</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>890</price>
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
@@ -412,7 +412,7 @@
       </offer>
       <offer id="PRPT-SOFT-020" available="unknown">
         <name>Adobe Creative Cloud Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2990</price>
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
@@ -420,7 +420,7 @@
       </offer>
       <offer id="PRPT-SOFT-005" available="true">
         <name>Adobe Photography Plan 1TB</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>10990</price>
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
@@ -428,7 +428,7 @@
       </offer>
       <offer id="PRPT-SOFT-021" available="true">
         <name>Adobe Photoshop Elements &amp; Premiere Elements 2025</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>3490</price>
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
@@ -436,7 +436,7 @@
       </offer>
       <offer id="PRPT-SOFT-022" available="true">
         <name>Adobe Acrobat Standard</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>740</price>
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
@@ -444,7 +444,7 @@
       </offer>
       <offer id="PRPT-SOFT-023" available="true">
         <name>Adobe Substance 3D</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>590</price>
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
@@ -452,7 +452,7 @@
       </offer>
       <offer id="PRPT-SOFT-024" available="true">
         <name>AutoCAD</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1950</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
@@ -460,7 +460,7 @@
       </offer>
       <offer id="PRPT-SOFT-025" available="true">
         <name>Revit</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2490</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
@@ -468,7 +468,7 @@
       </offer>
       <offer id="PRPT-SOFT-026" available="true">
         <name>3ds Max</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2490</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
@@ -476,7 +476,7 @@
       </offer>
       <offer id="PRPT-SOFT-027" available="true">
         <name>Maya</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1950</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
@@ -484,7 +484,7 @@
       </offer>
       <offer id="PRPT-SOFT-028" available="true">
         <name>Inventor</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2490</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
@@ -492,7 +492,7 @@
       </offer>
       <offer id="PRPT-SOFT-029" available="false">
         <name>JetBrains All Apps</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>3990</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -500,7 +500,7 @@
       </offer>
       <offer id="PRPT-SOFT-030" available="false">
         <name>JetBrains PyCharm</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -508,7 +508,7 @@
       </offer>
       <offer id="PRPT-SOFT-031" available="false">
         <name>JetBrains IntelliJ IDEA Ultimate</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -516,7 +516,7 @@
       </offer>
       <offer id="PRPT-SOFT-032" available="false">
         <name>JetBrains PhpStorm</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -524,7 +524,7 @@
       </offer>
       <offer id="PRPT-SOFT-033" available="false">
         <name>JetBrains WebStorm</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1990</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -532,7 +532,7 @@
       </offer>
       <offer id="PRPT-SOFT-034" available="true">
         <name>Parallels Desktop Pro</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>6890</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -540,7 +540,7 @@
       </offer>
       <offer id="PRPT-SOFT-035" available="true">
         <name>Parallels Desktop Standard</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>4890</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -548,7 +548,7 @@
       </offer>
       <offer id="PRPT-SOFT-036" available="true">
         <name>Windows Server</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>790</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -556,7 +556,7 @@
       </offer>
       <offer id="PRPT-SOFT-037" available="true">
         <name>Microsoft SQL Server</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2890</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -564,7 +564,7 @@
       </offer>
       <offer id="PRPT-SOFT-038" available="true">
         <name>Visual Studio</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1590</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
@@ -572,7 +572,7 @@
       </offer>
       <offer id="PRPT-SOFT-039" available="unknown">
         <name>Kaspersky</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>2590</price>
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
@@ -580,7 +580,7 @@
       </offer>
       <offer id="PRPT-SOFT-040" available="true">
         <name>ESET NOD32</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1390</price>
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
@@ -588,7 +588,7 @@
       </offer>
       <offer id="PRPT-SOFT-041" available="true">
         <name>Dr.Web</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>690</price>
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
@@ -596,7 +596,7 @@
       </offer>
       <offer id="PRPT-SOFT-042" available="unknown">
         <name>PRO32</name>
-        <url>https://prpt.tilda.ws/software-subscriptions</url>
+        <url>https://prptstudio.ru/software-subscriptions</url>
         <price>1790</price>
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
@@ -604,7 +604,7 @@
       </offer>
       <offer id="PRPT-CERT-019" available="true">
         <name>Экспертиза документов для таможни</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -612,7 +612,7 @@
       </offer>
       <offer id="PRPT-CERT-020" available="true">
         <name>Регистрация в ГКРЧ</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -620,7 +620,7 @@
       </offer>
       <offer id="PRPT-CERT-021" available="true">
         <name>Регистрация в Роскомнадзоре</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -628,7 +628,7 @@
       </offer>
       <offer id="PRPT-CERT-022" available="true">
         <name>Декларация ТР ТС НВО</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -636,7 +636,7 @@
       </offer>
       <offer id="PRPT-CERT-023" available="true">
         <name>Декларация ТР ТС ЭМС</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -644,7 +644,7 @@
       </offer>
       <offer id="PRPT-CERT-024" available="true">
         <name>Декларация ТР ТС БМиО</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -652,7 +652,7 @@
       </offer>
       <offer id="PRPT-CERT-025" available="true">
         <name>Нотификация ФСБ</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -660,7 +660,7 @@
       </offer>
       <offer id="PRPT-CERT-026" available="true">
         <name>Руководство по эксплуатации (РЭ)</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -668,7 +668,7 @@
       </offer>
       <offer id="PRPT-CERT-027" available="true">
         <name>Добровольный сертификат — сейсмика</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -676,7 +676,7 @@
       </offer>
       <offer id="PRPT-CERT-028" available="true">
         <name>Добровольный сертификат — климатическое исполнение</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -684,7 +684,7 @@
       </offer>
       <offer id="PRPT-CERT-029" available="true">
         <name>Добровольный сертификат — без ГМО</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -692,7 +692,7 @@
       </offer>
       <offer id="PRPT-CERT-030" available="true">
         <name>Добровольный сертификат — Халяль</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -700,7 +700,7 @@
       </offer>
       <offer id="PRPT-CERT-031" available="true">
         <name>Добровольный сертификат — Кошер</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -708,7 +708,7 @@
       </offer>
       <offer id="PRPT-CERT-032" available="true">
         <name>Добровольный сертификат «Чистый продукт»</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -716,7 +716,7 @@
       </offer>
       <offer id="PRPT-CERT-033" available="true">
         <name>Добровольный сертификат промышленной безопасности</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -724,7 +724,7 @@
       </offer>
       <offer id="PRPT-CERT-034" available="true">
         <name>Отказное письмо от добровольного органа</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
@@ -732,7 +732,7 @@
       </offer>
       <offer id="PRPT-CERT-035" available="true">
         <name>Отрицательное решение</name>
-        <url>https://prpt.tilda.ws/certification</url>
+        <url>https://prptstudio.ru/certification</url>
         <price>10000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
