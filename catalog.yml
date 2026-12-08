@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-05 02:41">
+<yml_catalog date="2026-12-09 00:33">
   <shop>
     <name>PRPT</name>
     <company>PRPT STUDIO</company>
@@ -29,7 +29,7 @@
         <price>43900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
-        <description>Расширенный тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <description>Расширенный тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц. Единица расчёта: 1 месяц сопровождения.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
       </offer>
       <offer id="PRPT-010" available="true">
@@ -38,7 +38,7 @@
         <price>24900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
-        <description>Тариф «Стандарт» для ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <description>Тариф «Стандарт» для ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц. Единица расчёта: 1 месяц сопровождения.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
       </offer>
       <offer id="PRPT-009" available="true">
@@ -47,7 +47,7 @@
         <price>14900</price>
         <currencyId>RUR</currencyId>
         <categoryId>1</categoryId>
-        <description>Базовый тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц.</description>
+        <description>Базовый тариф ведения магазина на маркетплейсе. Конкретный состав сопровождения определяется техническим заданием. Стоимость за месяц. Единица расчёта: 1 месяц сопровождения.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac9a83f243f22dcb447c62f85/orig</picture>
       </offer>
       <offer id="PRPT-008" available="true">
@@ -56,7 +56,7 @@
         <price>555</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
-        <description>Создание или обработка фото с помощью нейросетей на основе исходного изображения. Цена за одну единицу.</description>
+        <description>Создание или обработка фото с помощью нейросетей на основе исходного изображения. Цена за одну единицу. Единица расчёта: 1 фото.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21168328/2a000001a1fac99653c908d207d9fc1266d3/orig</picture>
       </offer>
       <offer id="PRPT-007" available="true">
@@ -65,7 +65,7 @@
         <price>24990</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
-        <description>Комплексный контент: фото, видео и дизайн. Состав работ по техническому заданию.</description>
+        <description>Комплексный контент: фото, видео и дизайн. Состав работ по техническому заданию. Единица расчёта: 1 пакет FULL CONTENT; состав работ по техническому заданию.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/20222640/2a000001a1fac985f168ce174b6201444788/orig</picture>
       </offer>
       <offer id="PRPT-006" available="true">
@@ -74,7 +74,7 @@
         <price>23990</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
-        <description>Предметная фотосъёмка, обработка изображений и дизайн. Состав работ по техническому заданию.</description>
+        <description>Предметная фотосъёмка, обработка изображений и дизайн. Состав работ по техническому заданию. Единица расчёта: 1 пакет PHOTO + DESIGN; состав работ по техническому заданию.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac97159531bf9098e5c8ce0ae/orig</picture>
       </offer>
       <offer id="PRPT-005" available="true">
@@ -83,7 +83,7 @@
         <price>7990</price>
         <currencyId>RUR</currencyId>
         <categoryId>4</categoryId>
-        <description>Пакет OPTIMUM: инфографика для маркетплейсов, 7 слайдов. Состав и материалы согласуются по техническому заданию.</description>
+        <description>Пакет OPTIMUM: инфографика для маркетплейсов, 7 слайдов. Состав и материалы согласуются по техническому заданию. Объём пакета: 7 слайдов.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/19300642/2a000001a1fac95aa596a86beded179c0a90/orig</picture>
       </offer>
       <offer id="PRPT-004" available="true">
@@ -92,7 +92,7 @@
         <price>3490</price>
         <currencyId>RUR</currencyId>
         <categoryId>4</categoryId>
-        <description>Пакет START: инфографика для маркетплейсов, 5 слайдов. Состав и материалы согласуются по техническому заданию.</description>
+        <description>Пакет START: инфографика для маркетплейсов, 5 слайдов. Состав и материалы согласуются по техническому заданию. Объём пакета: 5 слайдов.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21065090/2a000001a1fac946ff30e2cdd0264f129944/orig</picture>
       </offer>
       <offer id="PRPT-003" available="true">
@@ -101,7 +101,7 @@
         <price>14999</price>
         <currencyId>RUR</currencyId>
         <categoryId>3</categoryId>
-        <description>Съёмка рекламных роликов, монтаж и разработка креатива. Стоимость от 14 999 ₽, состав работ по техническому заданию.</description>
+        <description>Съёмка рекламных роликов, монтаж и разработка креатива. Стоимость от 14 999 ₽, состав работ по техническому заданию. Единица расчёта: 1 проект; объём работ по техническому заданию.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac9f3d268a887855a022cf18a/orig</picture>
       </offer>
       <offer id="PRPT-002" available="true">
@@ -110,7 +110,7 @@
         <price>20000</price>
         <currencyId>RUR</currencyId>
         <categoryId>5</categoryId>
-        <description>Разработка одностраничного сайта на Tilda: лендинг и структура страницы. Стоимость от 20 000 ₽, итоговая цена зависит от технического задания.</description>
+        <description>Разработка одностраничного сайта на Tilda: лендинг и структура страницы. Стоимость от 20 000 ₽, итоговая цена зависит от технического задания. Единица расчёта: 1 одностраничный сайт.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8cbde356aafcb82f2b6994c/orig</picture>
       </offer>
       <offer id="PRPT-001" available="true">
@@ -119,7 +119,7 @@
         <price>15900</price>
         <currencyId>RUR</currencyId>
         <categoryId>6</categoryId>
-        <description>Яндекс Директ, VK Ads и аналитика рекламных кампаний. Рекламный бюджет оплачивается отдельно. Состав работ определяется техническим заданием. Стоимость указана за месяц.</description>
+        <description>Яндекс Директ, VK Ads и аналитика рекламных кампаний. Рекламный бюджет оплачивается отдельно. Состав работ определяется техническим заданием. Стоимость указана за месяц. Единица расчёта: 1 месяц сопровождения.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8acb5e68953a51c831756c5/orig</picture>
       </offer>
       <offer id="PRPT-CERT-001" available="true">
