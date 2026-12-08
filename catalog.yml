@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-09 01:03">
+<yml_catalog date="2026-12-09 01:10">
   <shop>
     <name>PRPT</name>
     <company>PRPT STUDIO</company>
@@ -129,6 +129,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Декларация ТР ТС / ЕАЭС. Партнёр СертУсс. Стоимость от 9000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1WUw79eQAKgkr_Gxgo-tlIRMD6HbCW9N7=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-002" available="true">
         <name>Сертификат ТР ТС / ЕАЭС</name>
@@ -137,6 +138,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Сертификат ТР ТС / ЕАЭС. Партнёр СертУсс. Стоимость от 45000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1GEcbpjDpEr6sYfbDODsbGQ4Q3ZWlYDmY=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-003" available="true">
         <name>Свидетельство государственной регистрации (СГР)</name>
@@ -145,6 +147,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Свидетельство государственной регистрации (СГР). Партнёр СертУсс. Стоимость от 65000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/18DGTXuYrVcfjxWqidf0V3qfi2AsTkBQa=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-004" available="true">
         <name>Отказное письмо</name>
@@ -216,6 +219,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Декларация средств связи. Партнёр СертУсс. Стоимость от 40000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1Z9Sh3sYJIC7rF31yA1oJzTmA5hc9wU9V=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-012" available="true">
         <name>Технические условия (ТУ)</name>
@@ -224,6 +228,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Технические условия (ТУ). Партнёр СертУсс. Стоимость от 9000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1OJ9i_RtvauSpr145Q8Is7SArULTExd8A=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-013" available="true">
         <name>Паспорт безопасности</name>
@@ -232,6 +237,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Паспорт безопасности. Партнёр СертУсс. Стоимость от 13500 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1mLJtNeSHnJ8mJpahyI3P_9gwRrolINf9=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-014" available="true">
         <name>MSDS / SDS</name>
@@ -240,6 +246,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: MSDS / SDS. Партнёр СертУсс. Стоимость от 16500 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1USmS2UF7wgU9Z0qJnaO-Eq8ml_cfv3sb=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-015" available="true">
         <name>Обоснование безопасности (ОБ)</name>
@@ -248,6 +255,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Обоснование безопасности (ОБ). Партнёр СертУсс. Стоимость от 10000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1HV61qxcVijLas6KTjIxNM4nSJ0iyJy7P=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-016" available="true">
         <name>Добровольный сертификат</name>
@@ -256,6 +264,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат. Партнёр СертУсс. Стоимость от 12000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1iL3KKK60CugDXq1MnIDnUzAoZl5uryeF=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-017" available="true">
         <name>Сертификация ISO</name>
@@ -264,6 +273,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Сертификация ISO. Партнёр СертУсс. Стоимость от 15000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1AaxD8QO4A0MJDN5We0XvQBb9y9l54e-a=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-018" available="true">
         <name>Пожарный сертификат</name>
@@ -272,6 +282,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Пожарный сертификат. Партнёр СертУсс. Стоимость от 20000 ₽, итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1wmB-JpR0v-MugSZeZalb8iVUf_ontqeJ=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-001" available="true">
         <name>ChatGPT Plus</name>
@@ -280,6 +291,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Тексты, анализ данных, изображения и рабочие задачи.</description>
+        <picture>https://lh3.googleusercontent.com/d/1GrJa8T9dRaHpaVQjnMy5z6RWGoLfomDW=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-006" available="true">
         <name>ChatGPT Pro X5</name>
@@ -288,6 +300,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Расширенный тариф для интенсивной работы.</description>
+        <picture>https://lh3.googleusercontent.com/d/1Mn19mgm8N1oztutrzsn6onY643OQDEIK=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-007" available="false">
         <name>ChatGPT Pro X20</name>
@@ -296,6 +309,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Тариф с повышенными лимитами использования. Стоимость и наличие уточняются.</description>
+        <picture>https://lh3.googleusercontent.com/d/1EuENdDKnz6kjINKaoNJXSS5qVMKo5dy4=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-002" available="true">
         <name>Claude Pro</name>
@@ -304,6 +318,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Работа с документами, текстами и кодом.</description>
+        <picture>https://lh3.googleusercontent.com/d/1QAWXrO5vWlPxOwZj7or-oxbVDIYB8hi1=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-003" available="true">
         <name>Perplexity Pro</name>
@@ -312,6 +327,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Поиск информации и исследовательские задачи.</description>
+        <picture>https://lh3.googleusercontent.com/d/1i6-kKsLYqQYVuO29C8AL3GSnTA8lSQo5=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-008" available="false">
         <name>Cursor Pro</name>
@@ -320,6 +336,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Редактор кода с ИИ-инструментами.</description>
+        <picture>https://lh3.googleusercontent.com/d/1JsF8dbEKzOjYPE9w1a9tEb70aA5pLy3g=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-009" available="true">
         <name>Gemini Pro + VEO 3 + Nano Banana Pro</name>
@@ -328,6 +345,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Комплект инструментов для текста, изображений и видео.</description>
+        <picture>https://lh3.googleusercontent.com/d/1CZiWasSgxXkISmV36bgKpPzvmzJf1xhK=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-010" available="false">
         <name>Antigravity IDE</name>
@@ -336,6 +354,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Среда разработки с ИИ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1EpYIzJpPG2BQUOczcme9tBTkB2_MxWLP=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-011" available="true">
         <name>Suno AI</name>
@@ -344,6 +363,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>Генерация музыки и аудиоматериалов.</description>
+        <picture>https://lh3.googleusercontent.com/d/113BuDOaZR6081a3zNXquJc12l4RZFmcQ=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-012" available="true">
         <name>Grok 4</name>
@@ -352,6 +372,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>8</categoryId>
         <description>ИИ-ассистент для повседневных задач.</description>
+        <picture>https://lh3.googleusercontent.com/d/199jYplRT8Weo71Bkc_Nqp4w7nYIHy2Cv=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-004" available="true">
         <name>Windows 11 Pro</name>
@@ -360,6 +381,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Профессиональная редакция Windows.</description>
+        <picture>https://lh3.googleusercontent.com/d/1RyWmK1q86_YY0KxhMIVmS7plZ1Q1_lR-=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-013" available="true">
         <name>Windows 10 Pro</name>
@@ -368,6 +390,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Для совместимых систем; учитывайте сроки поддержки.</description>
+        <picture>https://lh3.googleusercontent.com/d/1CT2hjUsrKJdnTJQDTmO1ARCbpiQbWRI2=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-014" available="true">
         <name>Office 2021 Professional Plus</name>
@@ -376,6 +399,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Офисный пакет для документов и таблиц.</description>
+        <picture>https://lh3.googleusercontent.com/d/1qwZC2sbfy8D8ZqokOg32JzAkkYcwQ2tb=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-015" available="true">
         <name>Office 2024 Professional Plus LTSC</name>
@@ -384,6 +408,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Офисные приложения; условия лицензии уточняются.</description>
+        <picture>https://lh3.googleusercontent.com/d/10-RJQVs0VGSBKAcietDaT38Ua8WyR-LK=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-016" available="true">
         <name>Microsoft 365 Personal</name>
@@ -392,6 +417,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Офисные приложения и облачные функции.</description>
+        <picture>https://lh3.googleusercontent.com/d/1RoPtSYITWYlPmIQBoGtxvhIVpqstTQQW=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-017" available="true">
         <name>Microsoft 365 Family</name>
@@ -400,6 +426,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Семейный тариф Microsoft 365.</description>
+        <picture>https://lh3.googleusercontent.com/d/14451yQlZtmsgZRJYGHDtZHotSxgDsQyi=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-018" available="true">
         <name>Microsoft Visio</name>
@@ -408,6 +435,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Диаграммы, схемы и процессы.</description>
+        <picture>https://lh3.googleusercontent.com/d/1N184A6RSy5fyNjoHy7WUVF74XQIVrByM=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-019" available="true">
         <name>Microsoft Project</name>
@@ -416,6 +444,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>9</categoryId>
         <description>Планирование проектов.</description>
+        <picture>https://lh3.googleusercontent.com/d/1J7UwxCznMfvjKF4417Kcakjw0ooEHHkm=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-020" available="unknown">
         <name>Adobe Creative Cloud Pro</name>
@@ -424,6 +453,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
         <description>Набор творческих приложений Adobe.</description>
+        <picture>https://lh3.googleusercontent.com/d/1B_1mxJO4ExkSvcuZZqpDk0o6q03Dwh8a=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-005" available="true">
         <name>Adobe Photography Plan 1TB</name>
@@ -432,6 +462,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
         <description>Photoshop и Lightroom.</description>
+        <picture>https://lh3.googleusercontent.com/d/1Qc2WbjkLZG7ImVDXWHKKkgt4AKwT0nVm=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-021" available="true">
         <name>Adobe Photoshop Elements &amp; Premiere Elements 2025</name>
@@ -440,6 +471,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
         <description>Обработка фотографий и монтаж видео.</description>
+        <picture>https://lh3.googleusercontent.com/d/1uXS8EdcoZe5lJaXBuU7n9HGUBEgoYL7J=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-022" available="true">
         <name>Adobe Acrobat Standard</name>
@@ -448,6 +480,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
         <description>Работа с PDF-документами.</description>
+        <picture>https://lh3.googleusercontent.com/d/1LKCe2SxBSzcbEephP5AsVNliSr66CxRa=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-023" available="true">
         <name>Adobe Substance 3D</name>
@@ -456,6 +489,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>10</categoryId>
         <description>Текстурирование и 3D-материалы.</description>
+        <picture>https://lh3.googleusercontent.com/d/1EQ5kIuf4sFn6xTEPFtai7iaK2tTLwiek=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-024" available="true">
         <name>AutoCAD</name>
@@ -464,6 +498,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
         <description>Чертежи и проектирование. Версия по запросу. Проверяйте право коммерческого использования.</description>
+        <picture>https://lh3.googleusercontent.com/d/1dzVT71j4anumzKKEykZVPuJwRvgCDolB=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-025" available="true">
         <name>Revit</name>
@@ -472,6 +507,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
         <description>BIM-проектирование. Проверяйте право коммерческого использования.</description>
+        <picture>https://lh3.googleusercontent.com/d/1ckGCSYCyCzPPIiiVmCAWV6vISfgzM2iJ=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-026" available="true">
         <name>3ds Max</name>
@@ -480,6 +516,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
         <description>Трёхмерная графика и визуализация. Проверяйте право коммерческого использования.</description>
+        <picture>https://lh3.googleusercontent.com/d/1oAgPQRsz69FYoMYbgfGGfGtdUxE3T-rM=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-027" available="true">
         <name>Maya</name>
@@ -488,6 +525,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
         <description>3D-моделирование и анимация. Проверяйте право коммерческого использования.</description>
+        <picture>https://lh3.googleusercontent.com/d/1A6h8C1_ww6JU_PjWgS0-jgIp3KF2Z7nx=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-028" available="true">
         <name>Inventor</name>
@@ -496,6 +534,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
         <description>Инженерное проектирование. Проверяйте право коммерческого использования.</description>
+        <picture>https://lh3.googleusercontent.com/d/12emHv5azj0Ealf1I45xhzKIEKtSyt3LB=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-029" available="false">
         <name>JetBrains All Apps</name>
@@ -504,6 +543,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Набор инструментов для разработки.</description>
+        <picture>https://lh3.googleusercontent.com/d/1vQvcLvuew7GNkYrRPOjkbrWSshMvUuSW=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-030" available="false">
         <name>JetBrains PyCharm</name>
@@ -512,6 +552,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Среда разработки Python.</description>
+        <picture>https://lh3.googleusercontent.com/d/1HcUqcLOuhVmkLCqbBz2XjLLRGvQLYMA0=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-031" available="false">
         <name>JetBrains IntelliJ IDEA Ultimate</name>
@@ -520,6 +561,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>IDE для JVM и других технологий.</description>
+        <picture>https://lh3.googleusercontent.com/d/1QbBthRcOzX-AbPfpINQms0C3RcRIszgi=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-032" available="false">
         <name>JetBrains PhpStorm</name>
@@ -528,6 +570,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Среда разработки PHP.</description>
+        <picture>https://lh3.googleusercontent.com/d/1ckQmsjJurJryHGY5n0G7qr8EawjIel5v=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-033" available="false">
         <name>JetBrains WebStorm</name>
@@ -536,6 +579,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>IDE для JavaScript и TypeScript.</description>
+        <picture>https://lh3.googleusercontent.com/d/1g_PJmPpqwe4zjzwd1WBmJfoqzdLq7kcM=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-034" available="true">
         <name>Parallels Desktop Pro</name>
@@ -544,6 +588,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Виртуализация на macOS.</description>
+        <picture>https://lh3.googleusercontent.com/d/1zVIt7Or_OfyUjHJ4hSgcOdnAoQrmXPrW=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-035" available="true">
         <name>Parallels Desktop Standard</name>
@@ -552,6 +597,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Виртуализация для повседневных задач.</description>
+        <picture>https://lh3.googleusercontent.com/d/1TxALPMYIB5MNQMJisZGDUDyvR5P7WTmY=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-036" available="true">
         <name>Windows Server</name>
@@ -560,6 +606,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Серверные редакции, подбор лицензирования.</description>
+        <picture>https://lh3.googleusercontent.com/d/17d7JQHpA1wB8VROIFlccoRe1cUTr28R0=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-037" available="true">
         <name>Microsoft SQL Server</name>
@@ -568,6 +615,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Системы управления базами данных.</description>
+        <picture>https://lh3.googleusercontent.com/d/1XJq0qOq3VjM5Hk-jRRXRsToiVBHm7PoM=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-038" available="true">
         <name>Visual Studio</name>
@@ -576,6 +624,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
         <description>Среда разработки Microsoft.</description>
+        <picture>https://lh3.googleusercontent.com/d/10btpBnIjUEGusLr4-iIbX2KiO6whCN2k=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-039" available="unknown">
         <name>Kaspersky</name>
@@ -584,6 +633,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
         <description>Защита устройств и данных.</description>
+        <picture>https://lh3.googleusercontent.com/d/13V6EKZ8DHH8p4CBmWr2uOi33LW01kvtY=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-040" available="true">
         <name>ESET NOD32</name>
@@ -592,6 +642,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
         <description>Защита рабочих и домашних устройств.</description>
+        <picture>https://lh3.googleusercontent.com/d/1s9xcD_BC6RPecV11Btc11NX1D1zDLJru=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-041" available="true">
         <name>Dr.Web</name>
@@ -600,6 +651,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
         <description>Антивирусные решения.</description>
+        <picture>https://lh3.googleusercontent.com/d/1NCPEE3y_ZlWBGQFTLWdWjzkLwa7AiO7m=w1200-rj</picture>
       </offer>
       <offer id="PRPT-SOFT-042" available="unknown">
         <name>PRO32</name>
@@ -608,6 +660,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>13</categoryId>
         <description>Решения для защиты устройств.</description>
+        <picture>https://lh3.googleusercontent.com/d/1qgAUxoPmw1SjKiCDrwLTch9KjbURS9pC=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-019" available="true">
         <name>Экспертиза документов для таможни</name>
@@ -616,6 +669,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Экспертиза документов для таможни. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1-JWpmkneSKFCEtbD61xDLNPPIc9mGto5=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-020" available="true">
         <name>Регистрация в ГКРЧ</name>
@@ -624,6 +678,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Регистрация в ГКРЧ. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1pL-cCRhGQX93KLOZodNXVCiDacsunR7c=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-021" available="true">
         <name>Регистрация в Роскомнадзоре</name>
@@ -632,6 +687,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Регистрация в Роскомнадзоре. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1jExeUZGB0mj8lxsC7M573Th_hsZmfx-l=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-022" available="true">
         <name>Декларация ТР ТС НВО</name>
@@ -640,6 +696,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Декларация ТР ТС НВО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1QnbFhfjew7mEZYtUprEG2x5MGNMuo5nx=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-023" available="true">
         <name>Декларация ТР ТС ЭМС</name>
@@ -648,6 +705,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Декларация ТР ТС ЭМС. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/11kaG7fehfVcbdxzMpEkyCLfkXN2KnM-b=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-024" available="true">
         <name>Декларация ТР ТС БМиО</name>
@@ -656,6 +714,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Декларация ТР ТС БМиО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1H9c9Hj_YwYbArUP_rh0JghEapjprQ0K3=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-025" available="true">
         <name>Нотификация ФСБ</name>
@@ -664,6 +723,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Нотификация ФСБ. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1toWRI7Vr-M9gIHfllGafJ6u9XIqPKydD=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-026" available="true">
         <name>Руководство по эксплуатации (РЭ)</name>
@@ -672,6 +732,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Руководство по эксплуатации (РЭ). Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1r8H1LAuB9V1px-t6cpIpQ2GQUk3Cwc-X=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-027" available="true">
         <name>Добровольный сертификат — сейсмика</name>
@@ -680,6 +741,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат — сейсмика. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/10O-J3XEx1zYJVL_tZytJtmtYXHkDmbiS=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-028" available="true">
         <name>Добровольный сертификат — климатическое исполнение</name>
@@ -688,6 +750,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат — климатическое исполнение. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1axkUUugLWp4uA1TcUqEAnWurgBwFaTcv=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-029" available="true">
         <name>Добровольный сертификат — без ГМО</name>
@@ -696,6 +759,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат — без ГМО. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1fcuWhPXQZLfpQxxKVWw1igq2Q_mcbi7H=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-030" available="true">
         <name>Добровольный сертификат — Халяль</name>
@@ -704,6 +768,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат — Халяль. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1nop1yG4zGzCSq049NBO_3V2jszh19_r4=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-031" available="true">
         <name>Добровольный сертификат — Кошер</name>
@@ -712,6 +777,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат — Кошер. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1-QplVMjCbX4SwSHcrEfYm3cvIiqjjpzz=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-032" available="true">
         <name>Добровольный сертификат «Чистый продукт»</name>
@@ -720,6 +786,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат «Чистый продукт». Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1uJE4TeogkkfKI3lcvNI0tYaKdyfzF1zm=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-033" available="true">
         <name>Добровольный сертификат промышленной безопасности</name>
@@ -728,6 +795,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Добровольный сертификат промышленной безопасности. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1bv6F8LRd5JQKN_y0V_ZC9_53YozGwgJm=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-034" available="true">
         <name>Отказное письмо от добровольного органа</name>
@@ -736,6 +804,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Отказное письмо от добровольного органа. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1IqjhiAE1s5NFgLHvITtRdkSZ3aZn6MoQ=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-035" available="true">
         <name>Отрицательное решение</name>
@@ -744,6 +813,7 @@
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Отрицательное решение. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <picture>https://lh3.googleusercontent.com/d/1PIqkc5_5Cgl7y1wtBF1OqXA0jsBvmaOP=w1200-rj</picture>
       </offer>
     </offers>
   </shop>
