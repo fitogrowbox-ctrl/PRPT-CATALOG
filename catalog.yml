@@ -719,10 +719,10 @@
       <offer id="PRPT-CERT-025" available="true">
         <name>Нотификация ФСБ</name>
         <url>https://prptstudio.ru/certification</url>
-        <price>10000</price>
+        <price>50000</price>
         <currencyId>RUR</currencyId>
         <categoryId>7</categoryId>
-        <description>Сопровождение оформления: Нотификация ФСБ. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
+        <description>Сопровождение оформления: Нотификация ФСБ. Стоимость от 50 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
         <picture>https://lh3.googleusercontent.com/d/1toWRI7Vr-M9gIHfllGafJ6u9XIqPKydD=w1200-rj</picture>
       </offer>
       <offer id="PRPT-CERT-026" available="true">
