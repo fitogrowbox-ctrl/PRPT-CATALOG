@@ -106,20 +106,20 @@
       </offer>
       <offer id="PRPT-002" available="true">
         <name>Одностраничный сайт</name>
-        <url>https://prptstudio.ru/</url>
+        <url>https://prptstudio.ru/sozdanie-sajtov</url>
         <price>20000</price>
         <currencyId>RUR</currencyId>
         <categoryId>5</categoryId>
-        <description>Разработка одностраничного сайта на Tilda: лендинг и структура страницы. Стоимость от 20 000 ₽, итоговая цена зависит от технического задания. Единица расчёта: 1 одностраничный сайт.</description>
+        <description>Разработка одностраничного сайта на Tilda: структура, дизайн, адаптация под мобильные устройства и форма для заявок по согласованию. Стоимость от 20 000 ₽ за один сайт; итоговая цена зависит от технического задания.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8cbde356aafcb82f2b6994c/orig</picture>
       </offer>
       <offer id="PRPT-001" available="true">
         <name>Рекламное сопровождение</name>
-        <url>https://prptstudio.ru/</url>
+        <url>https://prptstudio.ru/reklamnoe-soprovozhdenie</url>
         <price>15900</price>
         <currencyId>RUR</currencyId>
         <categoryId>6</categoryId>
-        <description>Яндекс Директ, VK Ads и аналитика рекламных кампаний. Рекламный бюджет оплачивается отдельно. Состав работ определяется техническим заданием. Стоимость указана за месяц. Единица расчёта: 1 месяц сопровождения.</description>
+        <description>Комплексное рекламное сопровождение: план работ, ведение согласованных кампаний в Яндекс Директе и VK Ads, проверка целей и отчёт по расходам и обращениям. Стоимость за месяц. Рекламный бюджет оплачивается отдельно. Состав работ согласовываем до запуска.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8acb5e68953a51c831756c5/orig</picture>
       </offer>
       <offer id="PRPT-CERT-001" available="true">
