@@ -6,6 +6,7 @@
     <url>https://prptstudio.ru/</url>
     <currencies>
       <currency id="RUR" rate="1" />
+      <currency id="RUB" rate="1" />
     </currencies>
     <categories>
       <category id="1">Ведение маркетплейсов</category>
@@ -114,12 +115,12 @@
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8cbde356aafcb82f2b6994c/orig</picture>
       </offer>
       <offer id="PRPT-001" available="true">
-        <name>Рекламное сопровождение</name>
+        <name>Настройка и ведение Яндекс Директа и VK Рекламы</name>
         <url>https://prptstudio.ru/reklamnoe-soprovozhdenie</url>
         <price>15900</price>
         <currencyId>RUR</currencyId>
         <categoryId>6</categoryId>
-        <description>Комплексное рекламное сопровождение: план работ, ведение согласованных кампаний в Яндекс Директе и VK Ads, проверка целей и отчёт по расходам и обращениям. Стоимость за месяц. Рекламный бюджет оплачивается отдельно. Состав работ согласовываем до запуска.</description>
+        <description>15 900 ₽ за настройку и ведение рекламы в обоих каналах: Яндекс Директе и VK Рекламе. Проверяем цели, настраиваем кампании, отслеживаем расходы и обращения. Состав работ согласовываем до запуска. Рекламный бюджет оплачивается отдельно.</description>
         <picture>https://avatars.mds.yandex.net/get-sprav-products/21687418/2a000001a1fac8acb5e68953a51c831756c5/orig</picture>
       </offer>
       <offer id="PRPT-CERT-001" available="true">
@@ -814,6 +815,33 @@
         <categoryId>7</categoryId>
         <description>Сопровождение оформления: Отрицательное решение. Стоимость от 10 000 ₽; итоговая цена зависит от продукции и объёма работ.</description>
         <picture>https://lh3.googleusercontent.com/d/1PIqkc5_5Cgl7y1wtBF1OqXA0jsBvmaOP=w1200-rj</picture>
+      </offer>
+      <offer id="PRPT-012" available="true">
+        <name>Разработка корпоративного сайта</name>
+        <vendor>PRPT STUDIO</vendor>
+        <url>https://prptstudio.ru/sozdanie-korporativnogo-sayta</url>
+        <price>150000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>От 150 000 ₽ за проект. Разработка многостраничного сайта компании: структура, дизайн, мобильная версия и формы заявок. Состав работ и итоговую стоимость согласовываем по техническому заданию.</description>
+      </offer>
+      <offer id="PRPT-013" available="true">
+        <name>Разработка интернет-магазина</name>
+        <vendor>PRPT STUDIO</vendor>
+        <url>https://prptstudio.ru/sozdanie-sajtov</url>
+        <price>150000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>От 150 000 ₽ за проект. Разработка интернет-магазина с каталогом, карточками товаров, корзиной и оформлением заказа. Способы оплаты и доставки, интеграции и итоговую стоимость согласовываем по техническому заданию.</description>
+      </offer>
+      <offer id="PRPT-014" available="true">
+        <name>Оформление и продвижение в Яндекс Картах и 2ГИС</name>
+        <vendor>PRPT STUDIO</vendor>
+        <url>https://prptstudio.ru/yandex-maps-2gis</url>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>От 5 000 ₽. Оформляем карточки компании в Яндекс Картах и 2ГИС: проверяем данные, рубрики, услуги, фото и ссылки. План продвижения и итоговую стоимость согласовываем по объёму работ. Платное размещение не входит в стоимость.</description>
       </offer>
     </offers>
   </shop>
