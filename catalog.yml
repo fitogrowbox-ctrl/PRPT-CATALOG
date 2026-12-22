@@ -823,6 +823,7 @@
         <price>150000</price>
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
+        <picture>https://fitogrowbox-ctrl.github.io/prpt-editorial-rss/prpt-corporate-og-1200x630.jpg</picture>
         <description>От 150 000 ₽ за проект. Разработка многостраничного сайта компании: структура, дизайн, мобильная версия и формы заявок. Состав работ и итоговую стоимость согласовываем по техническому заданию.</description>
       </offer>
       <offer id="PRPT-013" available="true">
@@ -832,6 +833,7 @@
         <price>150000</price>
         <currencyId>RUB</currencyId>
         <categoryId>5</categoryId>
+        <picture>https://lh3.googleusercontent.com/d/1WccVb_MrXGs3fBiwKeWQ-EweP36XL5_M</picture>
         <description>От 150 000 ₽ за проект. Разработка интернет-магазина с каталогом, карточками товаров, корзиной и оформлением заказа. Способы оплаты и доставки, интеграции и итоговую стоимость согласовываем по техническому заданию.</description>
       </offer>
       <offer id="PRPT-014" available="true">
@@ -841,6 +843,7 @@
         <price>5000</price>
         <currencyId>RUB</currencyId>
         <categoryId>6</categoryId>
+        <picture>https://lh3.googleusercontent.com/d/1ZncV-vuzmF4W83qSBk8Qjb3xFESQ8644</picture>
         <description>От 5 000 ₽. Оформляем карточки компании в Яндекс Картах и 2ГИС: проверяем данные, рубрики, услуги, фото и ссылки. План продвижения и итоговую стоимость согласовываем по объёму работ. Платное размещение не входит в стоимость.</description>
       </offer>
     </offers>
